@@ -25,12 +25,12 @@
 
 					<form action="./procesos/actualizar.php" method="POST">
 						<input type="text" hidden value="<?php echo $idMongo ?>" name="id">
-						<label for="paterno">Nombre de mascota</label>
-						<input type="text" class="form-control" id="paterno" name="paterno" value="<?php echo $datos->mascota ?>">
-						<label for="materno">Edad</label>
-						<input type="text" class="form-control" id="materno" name="materno" value="<?php echo $datos->edad ?>">
-						<label for="nombre">Especie</label>
-						<input type="text" class="form-control" id="nombre" name="nombre" value="<?php echo $datos->especie ?>">
+						<label for="mascota">Nombre de mascota</label>
+						<input type="text" class="form-control" id="mascota" name="mascota" value="<?php echo $datos->mascota ?>">
+						<label for="edad">Edad</label>
+						<input type="text" class="form-control" id="edad" name="edad" value="<?php echo $datos->edad ?>">
+						<label for="especie">Especie</label>
+						<input type="text" class="form-control" id="especie" name="especie" value="<?php echo $datos->especie ?>">
 						<label for="raza">Raza</label>
 						<input type="text" class="form-control" id="raza" name="raza" value="<?php echo $datos->raza ?>">
 						<label for="dueno">Nombre de dueño</label>
